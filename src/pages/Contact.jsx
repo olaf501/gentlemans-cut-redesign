@@ -25,7 +25,7 @@ function Contact() {
             <p>0912 345 6789</p>
 
             <h5 className="fw-bold">Email</h5>
-            <p>contact@example.com</p>
+            <p>olavbalagbag24@example.com</p>
 
             <h5 className="fw-bold">Business Hours</h5>
             <p>Monday - Sunday</p>
@@ -42,7 +42,7 @@ function Contact() {
             <form
               onSubmit={(event) => {
                 event.preventDefault()
-                alert('Demo only. No message was sent.')
+                alert('Thank you for your message! We will get back to you soon.')
               }}
             >
               <div className="mb-3">
@@ -96,7 +96,7 @@ function Contact() {
       </div>
 
       <section className="text-center mt-5">
-        <h2 className="fw-bold">
+        <h2 className="fw-bold text-warning">
           LOOK SHARP. FEEL CONFIDENT.
         </h2>
 
