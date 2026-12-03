@@ -1,0 +1,25 @@
+body {
+  background-color: #111111;
+  color: #f5f0e6;
+}
+
+h1, h2, h3, h4 {
+  color: #c9a227;
+}
+
+.navbar {
+  background-color: #111111 !important;
+}
+
+.navbar-brand {
+  color: #c9a227 !important;
+}
+
+.navbar .nav-link {
+  color: #f5f0e6;
+}
+
+.navbar .nav-link:hover,
+.navbar .nav-link.active {
+  color: #c9a227;
+}
